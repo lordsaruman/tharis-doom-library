@@ -1,2 +1,2 @@
 # LIBRARY-GITHUB-001
-N3 isolated preview. Atomic staging of approved card and catalog implemented with expected-head adapter contract; unit tests and CI configured. Actual authenticated adapter and Forge integration pending. No real cards published; SQLite untouched. Public repository requires explicit approval of each publication. No Supabase.
+N3 isolated preview. Prior CI 49014222067 success. GitHub authenticated adapter implemented: session-only caller token, fixed repository/ref, non-force commit, head checks, readback. No actual credential or real card used. Forge integration and adapter tests pending. Public repository: explicit publication approval required. SQLite untouched.
