@@ -20,3 +20,9 @@ ff77a2dbcebacc2e78759925a48bfc74e7d470db47edff7e9a4183352ecb747e validacao.json
 3fff9260230e11100c823704fee0f6ec0645dbb25c1245fa52a37482d52202ae composicoes.jpg
 240f140075f41e7c6705a68362e91cdc5310b00c88878a17c0cb8e8d82555525 camadas.json
 ```
+
+## Large image and Carta Pronta corrections
+
+Manager implementation fbb02cba370ca71bf13fbf5ca9cea413534c3248 on `preview/library-forge-v1`. Source, field and full-card images are SHA-256-addressed binary blobs, with small references in the envelope and the catalog and card paths published by one non-forced ref update. Legacy inline images remain readable. Image bytes are preserved up to the local 16 MiB limit and verified against the pinned revision before reopen. Ready mode, identity, complete image and any existing field image are preserved during editing and saving.
+
+Focused offline validation: 5 tests passed. The private batch round-trip covered 43 unchanged images including the 27 formerly oversized envelopes, and 5 ready-card edits retained their mode, identity and bytes. A simulated GitHub adapter exercised a 1,200,000-byte blob, raw readback and integrity rejection. No new authenticated remote write, real cards, Beta promotion or migration data. Four missing artworks and further improvements deferred. Original private batch and SQLite unchanged.
