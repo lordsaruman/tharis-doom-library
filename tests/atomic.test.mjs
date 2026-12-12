@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {stagePublication,publishAtomic} from '../src/atomic.mjs';
+const catalog={format:'tharis-library-catalog',version:1,cards:[]};
+const v={format:'tharis-forge-card',version:1,data:{libraryCardId:'a',image:'original'}};
+assert.throws(()=>stagePublication(catalog,v));
+const files=stagePublication(catalog,v,{approved:true});
+assert.equal(files.length,2);
+assert.deepEqual(JSON.parse(files[0].content),v);
+const next=JSON.parse(files[1].content);
+assert.equal(stagePublication(next,v,{approved:true}).length,2);
+assert.equal(JSON.parse(stagePublication(next,v,{approved:true})[1].content).cards.length,1);
+await assert.rejects(publishAtomic({snapshot:async()=>({head:'old',catalog}),commit:async()=>{throw Error('conflict')}},v,{approved:true}),/conflict/);

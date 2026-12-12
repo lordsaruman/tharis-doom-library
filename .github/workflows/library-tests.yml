@@ -1,0 +1,10 @@
+name: Library tests
+on: [push]
+permissions:
+  contents: read
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tests/publish.test.mjs && node tests/atomic.test.mjs
