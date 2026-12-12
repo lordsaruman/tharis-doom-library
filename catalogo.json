@@ -1,5 +1,11 @@
 {
   "format": "tharis-library-catalog",
   "version": 1,
-  "cards": []
+  "cards": [
+    {
+      "id": "synthetic-library-github-001",
+      "status": "approved",
+      "path": "cartas/synthetic-library-github-001.tharis.json"
+    }
+  ]
 }

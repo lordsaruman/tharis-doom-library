@@ -1,0 +1,20 @@
+{
+  "format": "tharis-forge-card",
+  "version": 1,
+  "id": "synthetic-library-github-001",
+  "step": 0,
+  "data": {
+    "libraryCardId": "synthetic-library-github-001",
+    "Nome da Carta": "Fixture sintética",
+    "Tipo de Carta": "Criatura"
+  },
+  "libraryCard": {
+    "id": "synthetic-library-github-001",
+    "name": "Fixture sintética",
+    "type": "Criatura",
+    "cost": 1,
+    "life": 1,
+    "power": 1,
+    "defense": 0
+  }
+}
