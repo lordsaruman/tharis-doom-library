@@ -6,6 +6,11 @@
       "id": "synthetic-library-github-001",
       "status": "approved",
       "path": "cartas/synthetic-library-github-001.tharis.json"
+    },
+    {
+      "id": "synthetic-browser-p1-large-v1",
+      "status": "approved",
+      "path": "cartas/synthetic-browser-p1-large-v1.tharis.json"
     }
   ]
 }

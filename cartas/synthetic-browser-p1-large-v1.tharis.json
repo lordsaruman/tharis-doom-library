@@ -1,0 +1,42 @@
+{
+  "format": "tharis-forge-card",
+  "version": 1,
+  "id": "synthetic-browser-p1-large-v1",
+  "step": 0,
+  "data": {
+    "libraryCardId": "synthetic-browser-p1-large-v1",
+    "Nome da Carta": "Fixture P1 sintética",
+    "Tipo de Carta": "Criatura",
+    "creationMode": "ready"
+  },
+  "libraryCard": {
+    "id": "synthetic-browser-p1-large-v1",
+    "name": "Fixture P1 sintética",
+    "type": "Criatura",
+    "faction": "",
+    "rarity": "Bronze",
+    "alignment": "",
+    "trait": "",
+    "cost": "",
+    "life": "",
+    "power": "",
+    "defense": "",
+    "effect": "",
+    "flavor": "",
+    "creationMode": "ready",
+    "creatureFrame": "approved-v1",
+    "nameOffsetY": 0,
+    "nameFontScale": 100,
+    "nameBold": false,
+    "nameItalic": false,
+    "nameUnderline": false,
+    "flavorDividerOffsetY": 0,
+    "magicGradientOffsetY": 0,
+    "magicTextGradient": 180,
+    "flavorTextOffsetY": 0,
+    "flavorFontScale": 100,
+    "effectOffsetY": 0,
+    "effectFontScale": 100,
+    "imageAsset": "artes/b29c95ca12b014261ab7b89603b5304bb36e67c649eacb8c04e5c47abf3d5590.png"
+  }
+}
