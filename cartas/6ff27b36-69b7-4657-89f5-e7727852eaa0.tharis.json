@@ -33,7 +33,8 @@
     "imageSaturation": 100,
     "flavorTextOffsetY": -0.01,
     "magicTextGradient": 180,
-    "flavorDividerOffsetY": -0.01
+    "flavorDividerOffsetY": -0.01,
+    "creatureFrame": "approved-v1"
   },
   "libraryCard": {
     "id": "6ff27b36-69b7-4657-89f5-e7727852eaa0",
@@ -75,6 +76,7 @@
     "cardAnimationStyle": "glow",
     "cardAnimationIntensity": 50,
     "cardAnimationSpeed": 50,
-    "imageAsset": "artes/e197f3166186519f6b090109a0f3b1fa2e2dd3ac72255ed4414108c87fad1d7d.png"
+    "imageAsset": "artes/e197f3166186519f6b090109a0f3b1fa2e2dd3ac72255ed4414108c87fad1d7d.png",
+    "creatureFrame": "approved-v1"
   }
 }

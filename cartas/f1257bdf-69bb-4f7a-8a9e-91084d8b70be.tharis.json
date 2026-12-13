@@ -33,7 +33,8 @@
     "effectFontScale": 100,
     "flavorFontScale": 100,
     "flavorTextOffsetY": 0,
-    "flavorDividerOffsetY": 0
+    "flavorDividerOffsetY": 0,
+    "creatureFrame": "approved-v1"
   },
   "libraryCard": {
     "id": "f1257bdf-69bb-4f7a-8a9e-91084d8b70be",
@@ -75,6 +76,7 @@
     "cardAnimationStyle": "glow",
     "cardAnimationIntensity": 50,
     "cardAnimationSpeed": 50,
-    "imageAsset": "artes/022769444835abeba7ab858378bb1cf7960e0a5a9c0ede741772e94f5b505a71.png"
+    "imageAsset": "artes/022769444835abeba7ab858378bb1cf7960e0a5a9c0ede741772e94f5b505a71.png",
+    "creatureFrame": "approved-v1"
   }
 }
