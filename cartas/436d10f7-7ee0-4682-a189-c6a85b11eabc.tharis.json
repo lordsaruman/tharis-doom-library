@@ -7,7 +7,7 @@
     "libraryCardId": "436d10f7-7ee0-4682-a189-c6a85b11eabc",
     "Nome da Carta": "Noviça da Primeira Lágrima",
     "Tipo de Carta": "Criatura",
-    "Facção": "Ordem das Lágrimas Sagradas",
+    "Facção": "Monte Celéstia",
     "Raridade": "Cobre",
     "Alinhamento": "Luz",
     "Custo previsto": "1",
@@ -34,13 +34,18 @@
     "flavorTextOffsetY": -0.045,
     "flavorFontScale": 130,
     "effectOffsetY": -0.025,
-    "effectFontScale": 130
+    "effectFontScale": 130,
+    "fieldAppearance": {
+      "zoom": 100,
+      "x": -19,
+      "y": -100
+    }
   },
   "libraryCard": {
     "id": "436d10f7-7ee0-4682-a189-c6a85b11eabc",
     "name": "Noviça da Primeira Lágrima",
     "type": "Criatura",
-    "faction": "Ordem das Lágrimas Sagradas",
+    "faction": "Monte Celéstia",
     "rarity": "Cobre",
     "alignment": "Luz",
     "trait": "",
@@ -83,7 +88,7 @@
     "effectOffsetY": -0.025,
     "effectFontScale": 130,
     "imageAsset": "artes/905564ce80dd50961df3a95e7bf1f54d025b974dae0693966fce2c08f95a3216.png",
-    "fieldImageAsset": "artes/f05a6c9a28558f01dbadb815f00b52969c22265fc28174a6cd79c72fc36e276a.webp",
-    "galleryImageAsset": "artes/f33fa77bccab08e9894770e41ddede103cfa14e7d00dc063d7ed399a865756ad.webp"
+    "fieldImageAsset": "artes/f4fa76edd5970f5ba7520bccf1c80c0bb5e8e821b55374d726797ac320ad915b.webp",
+    "galleryImageAsset": "artes/d5afee71abda51fe0f686eab48f6c6ea0fc79698c84b346799d4b48bc5daa487.webp"
   }
 }
