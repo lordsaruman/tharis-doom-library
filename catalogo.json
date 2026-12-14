@@ -276,6 +276,11 @@
       "id": "100b5e5b-81d4-4b4d-8ba6-82ee84664432",
       "status": "approved",
       "path": "cartas/100b5e5b-81d4-4b4d-8ba6-82ee84664432.tharis.json"
+    },
+    {
+      "id": "3d936f66-7456-4fb8-a192-e7b6af2e39fa",
+      "status": "approved",
+      "path": "cartas/3d936f66-7456-4fb8-a192-e7b6af2e39fa.tharis.json"
     }
   ]
 }
