@@ -68,11 +68,6 @@
       "path": "cartas/441dda81-c897-4946-bb40-d5d842d22fa0.tharis.json"
     },
     {
-      "id": "4471925f-c68b-458c-9ea0-1691cabf0a24",
-      "status": "approved",
-      "path": "cartas/4471925f-c68b-458c-9ea0-1691cabf0a24.tharis.json"
-    },
-    {
       "id": "45352fae-a572-4dc7-a6d2-9644cc5e53a8",
       "status": "approved",
       "path": "cartas/45352fae-a572-4dc7-a6d2-9644cc5e53a8.tharis.json"
@@ -286,6 +281,11 @@
       "id": "8b87769d-9a09-49fc-b2f6-2e94e318a827",
       "status": "approved",
       "path": "cartas/8b87769d-9a09-49fc-b2f6-2e94e318a827.tharis.json"
+    },
+    {
+      "id": "4471925f-c68b-458c-9ea0-1691cabf0a24",
+      "status": "approved",
+      "path": "cartas/4471925f-c68b-458c-9ea0-1691cabf0a24.tharis.json"
     }
   ]
 }
