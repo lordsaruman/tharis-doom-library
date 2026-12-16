@@ -301,6 +301,11 @@
       "id": "3c008d78-0097-4d26-b45d-8e32f54f4bb3",
       "status": "approved",
       "path": "cartas/3c008d78-0097-4d26-b45d-8e32f54f4bb3.tharis.json"
+    },
+    {
+      "id": "522d7604-e2ed-49c6-acfc-a82c3b9ee765",
+      "status": "approved",
+      "path": "cartas/522d7604-e2ed-49c6-acfc-a82c3b9ee765.tharis.json"
     }
   ]
 }
