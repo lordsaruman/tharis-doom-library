@@ -5,7 +5,7 @@
   "step": 0,
   "data": {
     "libraryCardId": "fb9ab327-aeb7-4f61-b9b1-daa159e7d2b7",
-    "Nome da Carta": "Kamael Valonthir",
+    "Nome da Carta": "Grão-Mestre Kamael Valonthir",
     "Tipo de Carta": "Criatura",
     "Facção": "Monte Celéstia",
     "Raridade": "Ouro",
@@ -20,6 +20,7 @@
     "Nome da habilidade 2": "EXPURGAR O MAL",
     "Descrição da habilidade 1": "Ao entrar em campo, concede +1/+1/+0 às criaturas dos Purificadores.",
     "Descrição da habilidade 2": "Ao destruir uma criatura, ela é BANIDA",
+    "isNew": false,
     "traitLayout": {
       "text": "",
       "font": "georgia",
@@ -29,6 +30,7 @@
       "spacing": 110,
       "align": "center"
     },
+    "creationMode": "normal",
     "imageZoom": 41,
     "imageX": -9,
     "imageY": 37,
@@ -38,10 +40,18 @@
     "imageBrightness": 100,
     "imageSaturation": 100,
     "imageSharpness": 0,
+    "nameOffsetY": 0,
+    "nameFontScale": 100,
+    "nameBold": false,
+    "nameItalic": false,
+    "nameUnderline": false,
     "flavorDividerOffsetY": -0.025,
+    "magicGradientOffsetY": 0,
+    "magicTextGradient": 180,
     "flavorTextOffsetY": -0.035,
     "flavorFontScale": 115,
     "effectOffsetY": -0.01,
+    "effectFontScale": 100,
     "fieldAppearance": {
       "zoom": 100,
       "x": 22,
@@ -51,7 +61,7 @@
   "libraryCard": {
     "id": "fb9ab327-aeb7-4f61-b9b1-daa159e7d2b7",
     "isNew": false,
-    "name": "Kamael Valonthir",
+    "name": "Grão-Mestre Kamael Valonthir",
     "type": "Criatura",
     "faction": "Monte Celéstia",
     "rarity": "Ouro",
@@ -97,6 +107,6 @@
     "effectFontScale": 100,
     "imageAsset": "artes/1c4df5d23205ee31bfaeb2baeaf880041b13b06cccc4d389cce246340c2e1669.png",
     "fieldImageAsset": "artes/026b5ae8f7ba15be014da93ece88fdadd5721f88dd07d3864dfafe768065ad31.webp",
-    "galleryImageAsset": "artes/43b9356bd7422a3f49e5a56b3debe5e5443e1048ba7396d3db2e1bcb9a5381e5.webp"
+    "galleryImageAsset": "artes/3e904c80fa9d0a52993e67a3aef46a0db50a53c4b8baa63fba98fa9242b58eed.webp"
   }
 }
