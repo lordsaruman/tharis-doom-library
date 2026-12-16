@@ -20,6 +20,8 @@
     "Nome da habilidade 2": "",
     "Descrição da habilidade 1": "Ao ser destruída, compra uma carta.",
     "Descrição da habilidade 2": "",
+    "isNew": true,
+    "newSince": 1797425088490,
     "traitLayout": {
       "text": "",
       "font": "georgia",
@@ -29,6 +31,7 @@
       "spacing": 110,
       "align": "center"
     },
+    "creationMode": "normal",
     "imageZoom": 45,
     "imageX": 58,
     "imageY": 90,
@@ -38,9 +41,17 @@
     "imageBrightness": 100,
     "imageSaturation": 100,
     "imageSharpness": 0,
+    "nameOffsetY": 0,
+    "nameFontScale": 100,
+    "nameBold": false,
+    "nameItalic": false,
+    "nameUnderline": false,
     "flavorDividerOffsetY": -0.030000000000000002,
+    "magicGradientOffsetY": 0,
+    "magicTextGradient": 180,
     "flavorTextOffsetY": -0.035,
     "flavorFontScale": 125,
+    "effectOffsetY": 0,
     "effectFontScale": 140,
     "fieldAppearance": {
       "zoom": 100,
@@ -50,6 +61,8 @@
   },
   "libraryCard": {
     "id": "fb5ea68e-abe7-469c-87d3-c434f191414d",
+    "isNew": true,
+    "newSince": 1797425088490,
     "name": "Acólita da Abnegação",
     "type": "Criatura",
     "faction": "Monte Celéstia",
@@ -96,7 +109,6 @@
     "effectFontScale": 140,
     "imageAsset": "artes/1cdbbee837b122addd912df5a20d6cca1f3fc2f8234e0f7a3fe5581ff6cb9060.png",
     "fieldImageAsset": "artes/db2ddb01614877c7360efb3a55d6cbdce81cb6ce076281ed62db3f909878ea7a.webp",
-    "galleryImageAsset": "artes/381ed37e0ee6b7dfa30710e15a5440ab7f7b2c5a7b62373892e455c67c9e6602.webp",
-    "creatorLogin": "lordsaruman"
+    "galleryImageAsset": "artes/24f1fbee4e9c85101b9413c3b21e3d9c1f51124f4e0f5f95c2a6d3cd019b4bd2.webp"
   }
 }
