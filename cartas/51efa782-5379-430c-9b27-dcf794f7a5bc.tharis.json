@@ -20,6 +20,8 @@
     "Nome da habilidade 2": "",
     "Descrição da habilidade 1": "Ao entrar em campo, remove um efeito negativo de uma criatura aliada.",
     "Descrição da habilidade 2": "",
+    "isNew": true,
+    "newSince": 1797425131925,
     "traitLayout": {
       "text": "",
       "font": "georgia",
@@ -29,6 +31,7 @@
       "spacing": 110,
       "align": "center"
     },
+    "creationMode": "normal",
     "imageZoom": 34,
     "imageX": -2,
     "imageY": 44,
@@ -38,10 +41,18 @@
     "imageBrightness": 100,
     "imageSaturation": 100,
     "imageSharpness": 0,
+    "nameOffsetY": 0,
+    "nameFontScale": 100,
+    "nameBold": false,
+    "nameItalic": false,
+    "nameUnderline": false,
     "flavorDividerOffsetY": -0.030000000000000002,
+    "magicGradientOffsetY": 0,
+    "magicTextGradient": 180,
     "flavorTextOffsetY": -0.04,
     "flavorFontScale": 115,
     "effectOffsetY": -0.02,
+    "effectFontScale": 100,
     "fieldAppearance": {
       "zoom": 100,
       "x": -66,
@@ -50,7 +61,8 @@
   },
   "libraryCard": {
     "id": "51efa782-5379-430c-9b27-dcf794f7a5bc",
-    "isNew": false,
+    "isNew": true,
+    "newSince": 1797425131925,
     "name": "Acólito de Helm",
     "type": "Criatura",
     "faction": "Monte Celéstia",
@@ -97,6 +109,6 @@
     "effectFontScale": 100,
     "imageAsset": "artes/fe220fe545a03b99d5c0280044ce44c69df846cb7749c504bcd0b20b2ed77308.png",
     "fieldImageAsset": "artes/22efce7733831c5ca0527bf2387772165ac62cb6b9f28ac333ec7fe6a8080718.webp",
-    "galleryImageAsset": "artes/ca593ab1bc3f9e2ff59256986fe9eefa0aa3ad139cc7ff87cf26e992bda239a6.webp"
+    "galleryImageAsset": "artes/e1e16c466d947b6225b4364ac42d068291d98dfda46853814ee7340156bd7b1a.webp"
   }
 }
