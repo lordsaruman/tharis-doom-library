@@ -20,6 +20,8 @@
     "Nome da habilidade 2": "",
     "Descrição da habilidade 1": "As criaturas aliadas recebem \n+1 Defesa. Criaturas inimigas\ndas sombras recebem\n +1 de dano.",
     "Descrição da habilidade 2": "",
+    "isNew": true,
+    "newSince": 1797425754676,
     "imageZoom": 93,
     "imageX": -20,
     "imageY": -32,
@@ -38,7 +40,8 @@
   },
   "libraryCard": {
     "id": "796b661b-64a3-4804-bc10-b328319f8ff3",
-    "isNew": false,
+    "isNew": true,
+    "newSince": 1797425754676,
     "name": "Forte Radiante",
     "type": "Construção",
     "faction": "Monte Celéstia",
